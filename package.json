@@ -1,0 +1,15 @@
+{
+  "name": "@pefalne/feriados-br",
+  "version": "1.0.0",
+  "description": "Feriados nacionais do Brasil (inclusive os móveis, pela Páscoa), pontos facultativos e cálculo de dias úteis. Sem dependências.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": ["index.js", "index.d.ts"],
+  "scripts": { "test": "node --test" },
+  "keywords": ["feriados", "dias-uteis", "pascoa", "carnaval", "calendario", "prazo", "brasil"],
+  "author": "pefalne",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/pefalne/feriados-br.git" },
+  "publishConfig": { "registry": "https://npm.pkg.github.com" },
+  "engines": { "node": ">=18" }
+}
