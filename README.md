@@ -1,5 +1,7 @@
 # feriados-br
 
+[![CI](https://img.shields.io/github/actions/workflow/status/pefalne/feriados-br/ci.yml?branch=main&label=CI)](https://github.com/pefalne/feriados-br/actions/workflows/ci.yml) [![CodeQL](https://img.shields.io/github/actions/workflow/status/pefalne/feriados-br/codeql.yml?branch=main&label=CodeQL)](https://github.com/pefalne/feriados-br/actions/workflows/codeql.yml)
+
 Feriados nacionais do Brasil, pontos facultativos federais e cálculo de **dias úteis**. Sem dependências.
 
 - Feriados fixos, incluindo o **Dia Nacional de Zumbi e da Consciência Negra (20/11)**, feriado nacional a partir de 2024
